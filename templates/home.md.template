@@ -1,0 +1,8 @@
+Welcome to the EVA platform wiki!
+
+## Carriages
+
+|     | Name | Footprint | Status |
+| --- | ---- | --------- | ------ |
+{% for key, carriage in data.carriages.items() %}| <img src="{{ data.base_url }}/images/{{carriage.id}}.png" width="100"/> | [{{carriage.name}}]({{ data.wiki_url }}/{{carriage.id}}/) | {{carriage.footprint|join("x")}} | {{carriage.status}} |
+{% endfor %}

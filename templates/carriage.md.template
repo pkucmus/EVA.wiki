@@ -1,0 +1,20 @@
+# {{ carriage.name }}
+
+<p float="left">
+  <img src="{{ base_url }}/images/{{ carriage.id }}.png" width="30%" />
+  <img src="{{ base_url }}/images/gifs/{{ carriage.id }}.gif" width="45%" />
+</p>
+
+# Dimensions
+
+The footprint of this carriage is 62.35 by 133.25 (not counting the probe holder).
+
+[Dimensions drawing]({{ base_url }}/pdf/{{ carriage.id }}.pdf)
+
+# BOM
+
+{{ bom }}
+
+# Assembly
+
+TBD...
