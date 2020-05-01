@@ -24,9 +24,10 @@ Cable Mounts - Top.stl|Printed|1|None
 Horns - Duct v2.stl|Printed|1|None
 5015 Blower Fan|Electronics|1|None
 4010/4020 Radial Fan|Electronics|1|None
-M3 hex nut|Hardware|10|None
+M3 hex nut|Hardware|11|None
 M5 nyloc hex nut|Hardware|2|None
 M5x35 hex screw|Hardware|2|None
+M3x8 hex screw|Hardware|1|None
 M3x12 hex screw|Hardware|5|4 to mount to MGN
 M3x20 hex screw|Hardware|1|None
 M3x25 hex screw|Hardware|2|None
